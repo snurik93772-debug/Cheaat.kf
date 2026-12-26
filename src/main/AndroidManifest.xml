@@ -4,8 +4,7 @@
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
 
     <application
-        android:label="Cheat"
-        android:theme="@style/Theme.AppCompat.DayNight.NoActionBar">
+        android:label="Cheat">
         <activity
             android:name=".MainActivity"
             android:exported="true">
